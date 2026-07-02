@@ -1,0 +1,8 @@
+# Rename your default branch to 'main'
+git branch -M main
+
+# Link your local folder to the remote GitHub repository
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+# Push your code up to GitHub
+git push -u origin main
